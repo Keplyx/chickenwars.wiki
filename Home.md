@@ -1,7 +1,6 @@
-Welcome to the chickenwars wiki!
+# Welcome to the chickenwars wiki!
 
 Here you can read more info on the plugin.
 
-For more info on how to setup your server, go here.
-
-If you want to learn how to play, go here.
+* [How to setup your server for chicken wars](https://github.com/Keplyx/chickenwars/wiki/Setup-your-server)
+* How to play
