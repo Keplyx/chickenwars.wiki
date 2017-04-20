@@ -1,4 +1,4 @@
-# Welcome to the chickenwars wiki!
+# Welcome to the Chicken Wars wiki!
 
 Here you can read more info on the plugin.
 
