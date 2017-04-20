@@ -1,1 +1,1 @@
-#HELP
+# Here you can learn how to setup your server
