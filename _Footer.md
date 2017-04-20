@@ -1,1 +1,1 @@
-Chicken wars | 2017 | Created by Keplyx
+Chicken wars | 2017 | Keplyx, Zipcore
