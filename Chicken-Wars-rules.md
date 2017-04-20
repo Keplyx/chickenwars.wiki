@@ -13,8 +13,20 @@ If the server enables the functionality, players can wear hats and have differen
 ## How is the play-style different from CSGO?
 As you have very low health, you must hide with other chickens, and act as one as much as possible. Do not run, unless someone is firing or jumping, walk in small steps, etc. A good tactic would be to make other chickens follow you by pressing E on them. To make sure players are hidden, the radar is disabled.
 
+## This is easy, I just have to kill every chicken in the map!
+Killing non-player chickens is forbidden. By default, if you kill more than 1, you are auto-killed (with of course, a comment on your death). Try to hold your fire until you are sure you found your target.
+
 ## Does the enemy see my weapons?
 Yes and no. If you hold your knife, it will be hidden from other players, but if you draw any other weapon, it will be visible! So try to hold your knife while blending in or you will be an easy target.
 
-## Weapons
+## Invisible knife? This is easy!
+Your knife is invisible, but you cannot use it. See it as weapon holstered mode, not a weapon itself.
+
+## Can I use any weapons?
 For the moment, players can only use pistols (usp or glock). In future versions, players will spawn with a p250 and will be able to buy an usp, a ssg, and grenades.
+
+## Anything else?
+This plugin has custom weapons:
+* Smoke grenades create chickens around them instead of releasing smoke
+* Decoys create a chicken holding your weapon as a bait.
+* More custom weapon will come in future updates!
