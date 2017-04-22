@@ -6,7 +6,7 @@ Chicken wars is a new game-mode in which every player is a chicken, in a map ful
 Kill the entire enemy team in the given time, but be careful not to shoot your teammates!
 
 ## A chicken player?
-Yes, in this game-mode, players have chicken models, move at chicken's speed and have very low health (default 15). They cannot crouch (but can crouch jump), and can make chicken sounds.
+Yes, in this game-mode, players have chicken models, have very low health (default 15), move at chicken's speed and can only move forward. They cannot crouch (but can crouch jump), and can make chicken sounds.
 
 If the server enables the functionality, players can wear hats and have different skins.
 
