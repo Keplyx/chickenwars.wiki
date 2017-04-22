@@ -2,11 +2,15 @@
 
 Weapon drawn, visible for other players
 ![20170422171853_1](https://cloud.githubusercontent.com/assets/23726131/25305719/b3e00ba2-2780-11e7-81cd-fbd0e75e8828.jpg)
+
 Holding knife, invisible for players
 ![20170422171855_1](https://cloud.githubusercontent.com/assets/23726131/25305721/b4e05976-2780-11e7-9dee-b438060a3907.jpg)
+
 Chickens can have different hats, skins
 ![20170422171919_1](https://cloud.githubusercontent.com/assets/23726131/25305722/b7b9acd8-2780-11e7-9b4b-ece655461c8d.jpg)
+
 You cannot kill too much non-player chickens...
 ![20170422172018_1](https://cloud.githubusercontent.com/assets/23726131/25305725/bc64e374-2780-11e7-8c7a-f6238b93a013.jpg)
+
 ...or you will be killed
 ![20170422172006_1](https://cloud.githubusercontent.com/assets/23726131/25305724/bb3e2f32-2780-11e7-86b7-6d7eaee75d8c.jpg)
