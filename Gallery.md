@@ -1,1 +1,1 @@
-# Here you see preview of the plugin
+# Here you see have a preview of the plugin
