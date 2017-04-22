@@ -1,11 +1,11 @@
 # Here you can learn how to setup your server
 
 ## Installation
-Simply download chickenwars.smx and put it in your server's plugins folder *(addons/sourcemod/plugins)*.
+Simply download [chickenwars.smx](https://github.com/Keplyx/chickenwars/blob/master/chickenwars.smx) and put it in your server's plugins folder *(addons/sourcemod/plugins)*.
 
 ## Setup
-At first launch in your server, the plugin will create a config file chickenwars.cfg under *cfg/sourcemod*.
-Here you can edit cvars to personalize your server. For example, you can change the amount of chickens to spawn (over 500 may lag, even crash your server), set which skins/hats chickens can have (white/brown, bunny ears, pumpkin head...), choose if players can set their own skins/hats, and more ([see the config file here](https://github.com/Keplyx/chickenwars/blob/master/chickenwars.cfg))
+At first launch, the plugin will create a config file chickenwars.cfg under *cfg/sourcemod*.
+Here you can edit cvars to personalize your server. For example, you can change the amount of chickens to spawn (over 500 may lag, even crash your server), set which skins/hats chickens can have (white/brown, bunny ears, pumpkin head...), choose if players can set their own skins/hats, and more ([see the config file here](https://github.com/Keplyx/chickenwars/blob/master/chickenwars.cfg)).
 
-You should always run the plugin in small maps, like **demolition** ([de_bank](http://counterstrike.wikia.com/wiki/Bank), [de_lake](http://counterstrike.wikia.com/wiki/Lake), [de_safehouse](http://counterstrike.wikia.com/wiki/Safehouse), [de_shortdust](http://counterstrike.wikia.com/wiki/Shortdust), [de_shorttrain](http://counterstrike.wikia.com/wiki/Shorttrain), [de_stmarc](http://counterstrike.wikia.com/wiki/Stmarc), [de_sugarcane](http://counterstrike.wikia.com/wiki/Sugarcane)) and **arms race** ([de_stmarc](http://counterstrike.wikia.com/wiki/Stmarc), [de_lake](http://counterstrike.wikia.com/wiki/Lake), [de_safehouse](http://counterstrike.wikia.com/wiki/Safehouse), [ar_baggage](http://counterstrike.wikia.com/wiki/Baggage), [ar_shoots](http://counterstrike.wikia.com/wiki/Shoots), [ar_monastery](http://counterstrike.wikia.com/wiki/Monastery)) maps for a better experience.
+You should always run the plugin in small maps, like **demolition** ([de_bank](http://counterstrike.wikia.com/wiki/Bank), [de_lake](http://counterstrike.wikia.com/wiki/Lake), [de_safehouse](http://counterstrike.wikia.com/wiki/Safehouse), [de_shortdust](http://counterstrike.wikia.com/wiki/Shortdust), [de_shorttrain](http://counterstrike.wikia.com/wiki/Shorttrain), [de_stmarc](http://counterstrike.wikia.com/wiki/Stmarc), [de_sugarcane](http://counterstrike.wikia.com/wiki/Sugarcane)) or **arms race** ([de_stmarc](http://counterstrike.wikia.com/wiki/Stmarc), [de_lake](http://counterstrike.wikia.com/wiki/Lake), [de_safehouse](http://counterstrike.wikia.com/wiki/Safehouse), [ar_baggage](http://counterstrike.wikia.com/wiki/Baggage), [ar_shoots](http://counterstrike.wikia.com/wiki/Shoots), [ar_monastery](http://counterstrike.wikia.com/wiki/Monastery)) maps for a better experience.
 
