@@ -21,3 +21,6 @@ Sound menu
 Custom buy menu
 ![20170429183242_1](https://cloud.githubusercontent.com/assets/23726131/25557114/d0686d66-2d0a-11e7-867a-ed8d5c3024a6.jpg)
 ![20170429183247_1](https://cloud.githubusercontent.com/assets/23726131/25557111/c429babe-2d0a-11e7-80dd-c4642037e7d2.jpg)
+
+[:globe_with_meridians: Custom Smoke (Chicken Spawner)](http://i.imgur.com/czW5vcF.gifv)
+
