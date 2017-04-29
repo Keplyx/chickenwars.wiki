@@ -14,3 +14,10 @@ You cannot kill too much non-player chickens...
 
 ...or you will be killed
 ![20170422172006_1](https://cloud.githubusercontent.com/assets/23726131/25305724/bb3e2f32-2780-11e7-86b7-6d7eaee75d8c.jpg)
+
+Sound menu
+![20170429183319_1](https://cloud.githubusercontent.com/assets/23726131/25557107/b5f0b7a4-2d0a-11e7-8855-9a8fa40392e6.jpg)
+
+Custom buy menu
+![20170429183242_1](https://cloud.githubusercontent.com/assets/23726131/25557114/d0686d66-2d0a-11e7-867a-ed8d5c3024a6.jpg)
+![20170429183247_1](https://cloud.githubusercontent.com/assets/23726131/25557111/c429babe-2d0a-11e7-80dd-c4642037e7d2.jpg)
