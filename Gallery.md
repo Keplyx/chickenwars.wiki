@@ -1,4 +1,4 @@
-# Here you see have a preview of the plugin
+# Here you can have a preview of the plugin
 
 Weapon drawn, visible for other players
 ![20170422171853_1](https://cloud.githubusercontent.com/assets/23726131/25305719/b3e00ba2-2780-11e7-81cd-fbd0e75e8828.jpg)
