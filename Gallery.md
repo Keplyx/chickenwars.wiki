@@ -1,5 +1,13 @@
 # Here you can have a preview of the plugin
 
+[:globe_with_meridians: Custom decoy (Bait)](http://i.imgur.com/6Z4uDQJ.gifv)
+
+[:globe_with_meridians: Custom Smoke (Chicken Spawner)](http://i.imgur.com/czW5vcF.gifv)
+
+[:globe_with_meridians: Custom he grenade (Kamikaze)](http://i.imgur.com/qjlB7Wv.gifv)
+
+[:globe_with_meridians: Custom molotov (Zombie)](http://i.imgur.com/xyJFF92.gifv)
+
 Weapon drawn, visible for other players
 ![20170422171853_1](https://cloud.githubusercontent.com/assets/23726131/25305719/b3e00ba2-2780-11e7-81cd-fbd0e75e8828.jpg)
 
@@ -21,11 +29,3 @@ Sound menu
 Custom buy menu
 ![20170429183242_1](https://cloud.githubusercontent.com/assets/23726131/25557114/d0686d66-2d0a-11e7-867a-ed8d5c3024a6.jpg)
 ![20170429183247_1](https://cloud.githubusercontent.com/assets/23726131/25557111/c429babe-2d0a-11e7-80dd-c4642037e7d2.jpg)
-
-[:globe_with_meridians: Custom decoy (Bait)](http://i.imgur.com/6Z4uDQJ.gifv)
-
-[:globe_with_meridians: Custom Smoke (Chicken Spawner)](http://i.imgur.com/czW5vcF.gifv)
-
-[:globe_with_meridians: Custom he grenade (Kamikaze)](http://i.imgur.com/qjlB7Wv.gifv)
-
-[:globe_with_meridians: Custom molotov (Zombie)](http://i.imgur.com/xyJFF92.gifv)
