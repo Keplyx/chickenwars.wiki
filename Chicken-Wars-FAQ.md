@@ -6,7 +6,7 @@ Chicken wars is a new game-mode in which every player is a chicken, in a map ful
 Kill the entire enemy team in the given time, but be careful not to shoot your teammates!
 
 ## A chicken player?
-Yes, in this game-mode, players have chicken models, have very low health (default 15), move at chicken's speed and can only move forward. They cannot crouch (but can crouch jump), and can make chicken sounds.
+Yes, in this game-mode, players have chicken models, have very low health (default 15), move at chicken's speed and can only move forward. They cannot crouch (but can crouch jump), can only move forward, and can make chicken sounds.
 
 If the server enables the functionality, players can wear hats and have different skins.
 
@@ -29,4 +29,5 @@ For the moment, players can only use pistols (usp or glock). In future versions,
 This plugin has custom weapons:
 * Smoke grenades create chickens around them instead of releasing smoke
 * Decoys create a chicken holding your weapon as a bait.
-* More custom weapon will come in future updates!
+* He grenades create a kamikaze chicken which will explode if a player goes near it (even you and your teammates)
+* Molotovs turns non-player chickens into zombies
