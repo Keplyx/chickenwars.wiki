@@ -23,7 +23,7 @@ Yes and no. If you hold your knife, it will be hidden from other players, but if
 Your knife is invisible, but you cannot use it. See it as weapon holstered mode, not a weapon itself.
 
 ## Can I use any weapons?
-Players spawn with a p250, can buy an usp, a ssg, and grenades, including a tactical grenade and an health shot. Theses can be brought in the custom buy menu (press [move down] key after spawn)
+Players spawn with a p250, can buy an usp, a ssg, and grenades, including a tactical grenade and an health shot. These can be brought in the custom buy menu (press [move down] key after spawn)
 
 ## Anything else?
 This plugin has custom weapons:
