@@ -1,1 +1,1 @@
-If you don't find an answer to your question here, [create an issue](https://github.com/Keplyx/chickenwars/issues)
+If you don't find an answer to your question on this wiki, [create an issue](https://github.com/Keplyx/chickenwars/issues)
