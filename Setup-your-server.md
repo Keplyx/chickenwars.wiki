@@ -10,7 +10,8 @@ Here you can edit cvars to personalize your server. For example, you can change 
 You should always run the plugin in small maps, like **demolition** ([de_bank](http://counterstrike.wikia.com/wiki/Bank), [de_lake](http://counterstrike.wikia.com/wiki/Lake), [de_safehouse](http://counterstrike.wikia.com/wiki/Safehouse), [de_shortdust](http://counterstrike.wikia.com/wiki/Shortdust), [de_shorttrain](http://counterstrike.wikia.com/wiki/Shorttrain), [de_stmarc](http://counterstrike.wikia.com/wiki/Stmarc), [de_sugarcane](http://counterstrike.wikia.com/wiki/Sugarcane)) or **arms race** ([de_stmarc](http://counterstrike.wikia.com/wiki/Stmarc), [de_lake](http://counterstrike.wikia.com/wiki/Lake), [de_safehouse](http://counterstrike.wikia.com/wiki/Safehouse), [ar_baggage](http://counterstrike.wikia.com/wiki/Baggage), [ar_shoots](http://counterstrike.wikia.com/wiki/Shoots), [ar_monastery](http://counterstrike.wikia.com/wiki/Monastery)) maps for a better experience.
 
 ## GameMode
-This plugin currently supports 2 gamemodes : Classic casual and classic competitive
+This plugin currently supports 2 gamemodes : **Classic casual** and **classic competitive**.
+
 It will probably work in other gamemodes but it wasn't tested and will probably have bugs.
 
 Currently working on FFA deathmatch (Free For All).
