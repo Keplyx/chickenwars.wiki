@@ -9,11 +9,10 @@ Here you can edit cvars to personalize your server. No additional models, textur
 
 #### Config file
 
-You can change the **amount of chickens** to spawn (over 500 may lag, even crash your server), set which **skins/hats** chickens can have (white/brown, bunny ears, pumpkin head...), choose if **players can set their own** skins/hats, enable the **custom menu** and set how much time it stays open, set **weapons prices** for the custom menu, choose whether to **use custom weapons**, and more.
-
-([See the config file here](https://github.com/Keplyx/chickenwars/blob/master/chickenwars.cfg)).
+You can change the **amount of chickens** to spawn (over 500 may lag, even crash your server), set which **skins/hats** chickens can have (white/brown, bunny ears, pumpkin head...), choose if **players can set their own** skins/hats, enable the **custom menu** and set how much time it stays open, set **weapons prices** for the custom menu, choose whether to **use custom weapons**, and more. ([See the config file here](https://github.com/Keplyx/chickenwars/blob/master/chickenwars.cfg)).
 
 If you use the custom menu, you will want to set **mp_buytime 0** and **mp_buy_anywhere 0** to stop players from using the classic menu.
+
 If you play in a classic defuse map, but don't want to have the bomb, you can remove it with **mp_give_player_C4 0**.
 
 ## Maps
