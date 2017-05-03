@@ -20,7 +20,7 @@ You should always run the plugin in small maps, like **demolition** ([de_bank](h
 You can also make make your own maps or use workshop maps, as long as they are small.
 
 ## GameMode
-This plugin currently supports 3 gamemodes : **Classic casual** and **classic competitive**, and **deathmatch**.
+This plugin currently supports 3 gamemodes : **Classic casual**, **classic competitive**, and **deathmatch**.
 While playing deathmatch, be sure to set **cw_ffa 1** to enable the free for all mode.
 
 It will probably work in other gamemodes but it wasn't tested and will probably have bugs.
