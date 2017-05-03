@@ -5,12 +5,13 @@ Simply download [chickenwars.smx](https://github.com/Keplyx/chickenwars/raw/mast
 
 ## Setup
 At first launch, the plugin will create a config file chickenwars.cfg under *cfg/sourcemod*.
-Here you can edit cvars to personalize your server.
+Here you can edit cvars to personalize your server. No additional models, textures are needed, only the plugin's .smx.
 
 #### Config file
 
-For example, you can change the amount of chickens to spawn (over 500 may lag, even crash your server), set which skins/hats chickens can have (white/brown, bunny ears, pumpkin head...), choose if players can set their own skins/hats, and more ([see the config file here](https://github.com/Keplyx/chickenwars/blob/master/chickenwars.cfg)).
+You can change the **amount of chickens** to spawn (over 500 may lag, even crash your server), set which **skins/hats** chickens can have (white/brown, bunny ears, pumpkin head...), choose if **players can set their own** skins/hats, enable the **custom menu** and set how much time it stays open, set **weapons prices** for the custom menu, choose whether to **use custom weapons**, and more.
 
+([See the config file here](https://github.com/Keplyx/chickenwars/blob/master/chickenwars.cfg)).
 
 ## Maps
 
